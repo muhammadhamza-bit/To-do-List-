@@ -102,9 +102,12 @@
 			edit_button.remove();
 		});
 		//show hide task button ki functionality
-		
+		if(list.length === 0){
+			show_hide_task_button.style.display = 'none';
+		}
 		show_hide_task_button.addEventListener('click',() => {
 			if(list.length === 0) {
+				
 				return;
 			}
 			if(list_for_result.style.display === 'none'){
