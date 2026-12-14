@@ -7,6 +7,7 @@ A simple and clean To-Do List application built with **HTML**, **CSS**, and **Ja
 - Clear all tasks from the list
 - Show / hide tasks
 - Track the total number of tasks
+- Also use local storage if the browser for this app 
 
 ## Live Demo
 - [Open Live To-Do List App](https://muhammadhamza-bit.github.io/To-do-List-/main.html)
